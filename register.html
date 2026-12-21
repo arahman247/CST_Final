@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Registration - Forward Fitness Club</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Forward Fitness Club Logo">
+        <h1>Forward Fitness Club</h1>
+        <p>Membership Registration</p>
+    </header>
+
+    <nav>
+        <a href="index.html">About Us</a>
+        <a class="active" href="register.html">Membership Registration</a>
+        <a href="creativity.html">Creativity</a>
+    </nav>
+
+    <main>
+        <section class="content-box">
+            <h2>Membership Registration Form</h2>
+
+            <form name="GymForm" id="registration-form" novalidate>
+
+                <div id="error-messages" aria-live="polite"></div>
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="full-name">Full Name:</label>
+                    <input type="text" id="full-name" name="fullname" required>
+
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <p class="small-note">Format: 555-123-4567 or (555) 123-4567</p>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="16" max="99" required>
+                    <p class="small-note">Age must be between 16 and 99.</p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Membership Information</legend>
+
+                    <label for="membership">Membership Type:</label>
+                    <select id="membership" name="membership" required>
+                        <option value="">Select Membership</option>
+                        <option value="Basic">Basic</option>
+                        <option value="Premium">Premium</option>
+                        <option value="Student">Student</option>
+                        <option value="Family">Family</option>
+                    </select>
+
+                    <label for="goals">Fitness Goals:</label>
+                    <textarea id="goals" name="goals" rows="4" required></textarea>
+                    <p class="small-note">Enter at least 10 characters.</p>
+
+                    <label for="start-date">Preferred Start Date:</label>
+                    <input type="date" id="start-date" name="startdate" required>
+
+                    <label for="workout-time">Preferred Workout Time:</label>
+                    <select id="workout-time" name="workouttime" required>
+                        <option value="">Select Workout Time</option>
+                        <option value="Morning">Morning</option>
+                        <option value="Afternoon">Afternoon</option>
+                        <option value="Evening">Evening</option>
+                    </select>
+                </fieldset>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    I agree to the terms and conditions.
+                </label>
+
+                <p id="form-message" aria-live="polite"></p>
+
+                <button type="submit">Submit Registration</button>
+                <button type="button" id="clear-button">Clear Entries</button>
+
+            </form>
+        </section>
+
+        <section class="content-box">
+            <h2>Membership Plans</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Monthly Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>Basic</td><td>$29</td></tr>
+                    <tr><td>Premium</td><td>$49</td></tr>
+                    <tr><td>Student</td><td>$24</td></tr>
+                    <tr><td>Family</td><td>$79</td></tr>
+                </tbody>
+            </table>
+
+        </section>
+
+       
+    </main>
+
+    <footer>
+        <p>Forward Fitness Club &copy; <span id="year"></span></p>
+    </footer>
+</body>
+</html>

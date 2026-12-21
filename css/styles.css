@@ -1,0 +1,389 @@
+/*
+Author: Atiqur Rahman
+Date: 12/14/2026
+File Name: styles.css
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, h2, div, img, ul, figure, figcaption {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b1e6e2;
+    color: #222222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+header {
+    position: relative;
+}
+
+header img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    border-radius: 10%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: #444444;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #789b45;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+#hero {
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+#hero img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+    border: 5px solid #584516;
+    padding: 10px;
+}
+.amenities-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.amenity {
+    text-align: center;
+    border: 5px solid #8dcbcf;
+    padding: 10px;
+     border-radius: 10%;
+}
+
+.amenity img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.amenity h3 {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+#hero figcaption {
+    font-style: italic;
+    padding: 8px;
+}
+
+.content-box {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+}
+
+h2 {
+    color: #405b2c;
+    margin-top: 0;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+}
+
+/* Images and Trainer Section */
+.trainer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.trainer-card {
+    border: 1px solid #dabebe;
+    padding: 25px;
+    text-align: center;
+}
+
+.trainer-card img {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+}
+
+.creativity-image {
+    width: 100%;
+    max-width: 500px;
+    display: block;
+    margin: 15px auto;
+}
+
+/* Tables and Forms */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #999999;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #405b2c;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #999999;
+    font: inherit;
+}
+
+input[type="checkbox"] {
+    width: auto;
+}
+
+.checkbox-label {
+    font-weight: normal;
+}
+
+button {
+    background-color: #405b2c;
+    color: white;
+    border: 0;
+    padding: 11px 18px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #293c1c;
+}
+
+#form-message.error {
+    color: red;
+    font-weight: bold;
+}
+
+#form-message.success {
+    color: green;
+    font-weight: bold;
+}
+
+#workout-result {
+    background-color: #eeeeee;
+    padding: 12px;
+    margin-top: 15px;
+}
+
+aside {
+    background-color: #e5ecdF;
+}
+
+.image-credits, .small-note {
+    font-size: 13px;
+}
+
+/* Registration form messages */
+#error-messages {
+    color: red;
+    font-weight: bold;
+}
+
+#form-message.success {
+    color: green;
+    font-weight: bold;
+}
+.slideshow {
+    width: 600px;
+    height: 300px;
+    margin: 20px auto;
+    overflow: hidden;
+}
+.join-button {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #789b45;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.join-button:hover {
+    background-color: #293c1c;
+}
+
+#banner {
+    width: 600px;
+    height: 300px;
+    object-fit: fill;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+#calendar_table {
+    background-color: white;
+    font-size: 0.9em;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#calendar_table caption {
+    text-align: center;
+    padding: 15px;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.calendar_weekdays {
+    background-color: #405b2c;
+    color: white;
+    width: 14.28%;
+    padding: 10px;
+}
+
+.calendar_dates {
+    text-align: left;
+    vertical-align: top;
+    padding: 5px;
+    border: 1px solid gray;
+    background-color: white;
+    height: 75px;
+    font-size: 0.8em;
+}
+
+#calendar_today {
+    font-weight: bold;
+    background-color: #b1e6e2;
+    border: 2px solid #405b2c;
+}
+
+/* Mobile and Tablet Layout */
+@media screen and (min-width: 600px) {
+    .trainer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #visit-us {
+        overflow: auto;
+    }
+
+    #visit-us address {
+        float: left;
+        width: 60%;
+    }
+}
+
+/* Desktop Layout */
+@media screen and (min-width: 1024px) {
+    .trainer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    main {
+        width: 85%;
+    }
+}
+@media screen and (max-width: 599px) {
+    .join-button {
+        position: static;
+        display: inline-block;
+        transform: none;
+        margin-top: 15px;
+    }
+}
+
+@media screen and (max-width: 599px) {
+
+    .slideshow {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+    }
+
+    #banner {
+        width: 100%;
+        height: auto;
+        max-width: 100%;
+        object-fit: contain;
+    }
+
+}

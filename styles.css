@@ -1,0 +1,257 @@
+
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styles */
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Header Styles */
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header img {
+    width: 100px;
+}
+
+header h1 {
+    font-size: 2em;
+    text-shadow: 2px 2px 3px black;
+}
+
+/* Navigation Styles */
+nav {
+    background-color: #333;
+    margin-bottom: 1%;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+
+nav li a:hover,
+nav li a.active {
+    background-color: tomato;
+}
+
+/* Main Content */
+main {
+    padding: 20px;
+    background-color: white;
+}
+
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+/* Hero Section */
+#hero {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#hero img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 3px 3px 8px gray;
+}
+
+#hero figcaption {
+    font-style: italic;
+    padding: 10px;
+}
+
+/* Content Sections */
+.content-box {
+    background-color: #f2f2f2;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.content-box h2 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.content-box ul,
+.content-box ol {
+    margin-left: 25px;
+    padding: 10px;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+}
+
+/* Trainer Section */
+.trainer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.trainer-card {
+    background-color: #eee;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px gray;
+}
+
+.trainer-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Hours Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th,
+td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #eee;
+}
+
+/* Testimonial */
+aside {
+    background-color: #ddd;
+    padding: 20px;
+    margin: 20px 0;
+    border-left: 5px solid tomato;
+    opacity: 0.9;
+}
+
+/* Visit Us Section */
+#visit-us {
+    padding: 20px;
+    background-color: #f2f2f2;
+}
+
+#visit-us address {
+    font-style: normal;
+    margin: 10px 0;
+}
+
+#visit-us a {
+    color: #222;
+}
+
+/* Image Credits */
+.image-credits {
+    font-size: 0.9em;
+    padding: 15px;
+    background-color: #eee;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Mobile Styles */
+.mobile {
+    display: block;
+}
+
+.tablet-desktop {
+    display: none;
+}
+
+/* Tablet Styles */
+@media screen and (min-width: 600px) {
+
+    .trainer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .mobile {
+        display: none;
+    }
+
+    .tablet-desktop {
+        display: block;
+    }
+
+    aside {
+        float: right;
+        width: 40%;
+    }
+
+    main {
+        padding: 30px;
+    }
+}
+
+/* Desktop Styles */
+@media screen and (min-width: 1024px) {
+
+    .trainer-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    main {
+        width: 90%;
+        margin: auto;
+    }
+
+    header h1 {
+        font-size: 2.5em;
+    }
+}

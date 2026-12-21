@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creativity - Forward Fitness Club</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <img src="images/logo.png" alt="Forward Fitness Club Logo">
+        <h1>Forward Fitness Club</h1>
+        <p>Fitness Workout Generator</p>
+        <a href="register.html" class="join-button">Join Now</a>
+
+    </header>
+    <nav>
+        <a href="index.html">About Us</a>
+        <a href="register.html">Membership Registration</a>
+        <a class="active" href="creativity.html">Creativity</a>
+    </nav>
+    <main>
+        <section class="content-box">
+        <h2>Gym Equipment We Provide and Much More</h2>
+        <p>View our gym equipment through this slideshow. The images change automatically every two seconds.</p>
+
+        <div class="slideshow">
+            <img id="banner" src="images/gym_1.gif" alt="Random slideshow image">
+        </div>
+        </section>
+        <section class="content-box">
+            <h2>Workout Generator</h2>
+            <p>Select a workout type and click the button to see a sample workout.</p>
+            <label for="focus">Choose Workout:</label>
+            <select id="focus">
+                <option value="strength">Strength</option>
+                <option value="cardio">Cardio</option>
+                <option value="fullbody">Full Body</option>
+            </select>
+            <button type="button" id="generate-workout">Generate Workout</button>
+            <div id="workout-result" aria-live="polite">
+                <p>Your workout will appear here.</p>
+            </div>
+        </section>
+        <section class="content-box">
+            <h2>Gym Class Schedule</h2>
+
+            <p>
+                Check our monthly calendar for upcoming gym classes
+                and fitness activities.
+            </p>
+
+            <div id="calendar"></div>
+        </section>
+
+        <section class="content-box">
+            <h2>Why Exercise?</h2>
+            <p>Regular exercise can help improve strength, endurance, and general fitness. Start slowly and choose activities that match your ability.</p>
+
+             <p>
+             Gym Slide Show Image 1:
+                 <a href="https://www.pexels.com/photo/modern-gym-with-advanced-fitness-equipment-40371847/"
+              target="_blank">
+            View Original Image
+            
+              </a>
+               </p>
+
+              <p>
+                  Gym Slide Show Image 2:
+              <a href="https://www.pexels.com/photo/treadmills-at-gym-12250460/"
+              target="_blank">
+            View Original Image
+              </a>
+             </p>
+             <p>
+                  Gym Slide Show Image 3:
+              <a href="https://www.pexels.com/photo/man-in-blue-tank-top-and-shorts-doing-battle-rope-workout-4720796/"
+              target="_blank">
+            View Original Image
+              </a>
+             </p>
+             
+            <p>
+                  Gym Slide Show Image 4:
+              <a href="https://www.pexels.com/photo/pull-ups-competition-at-gym-16966370/"
+              target="_blank">
+            View Original Image
+              </a>
+             </p>
+        </section>
+    </main>
+    <footer><p>Forward Fitness Club &copy; <span id="year"></span></p></footer>
+</body>
+</html>
